@@ -1,0 +1,20 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "sentinel-threat-feed-api",
+  "main": "worker.js",
+  "compatibility_date": "2026-12-18",
+  "workers_dev": true,
+  "vars": {
+    "SITE_ORIGIN": "https://cybsten.github.io"
+  },
+  "triggers": {
+    "crons": ["*/5 * * * *"]
+  },
+  "d1_databases": [
+    {
+      "binding": "DB",
+      "database_name": "sentinel-threats",
+      "database_id": "4588c497-6ea4-49db-9df2-acc0cc05a19d"
+    }
+  ]
+}
